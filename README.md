@@ -89,4 +89,80 @@ Categorized machines into three risk levels based on predicted failure probabili
 - **High Risk:** Probability of 0.60 or above
 
 This analysis provides an additional way to interpret predicted machine failure probabilities.
+8. Streamlit Application
+
+Developed an interactive Streamlit application that allows users to:
+
+Enter machine operating parameters.
+
+Estimate the probability of machine failure.
+
+Predict whether a machine is likely to fail.
+
+Classify the machine into Low, Medium, or High risk.
+
+The trained model and model configuration are saved using Joblib and loaded directly into the application.
+
+Technologies Used
+
+Python
+
+Pandas and NumPy
+
+Scikit-learn
+
+XGBoost
+
+Matplotlib and Seaborn
+
+SHAP
+
+Joblib
+
+Streamlit
+
+Jupyter Notebook
+
+Repository Structure
+
+Machine-Learning-Based-Predictive-Maintenance/
+│
+├── Predictive_Maintenance_Using_Machine_Learning.ipynb
+├── app.py
+├── predictive_maintenance_xgb.pkl
+├── model_info.pkl
+├── requirements.txt
+└── README.md
+
+How to Run the Project
+
+Clone the repository:
+
+git clone https://github.com/1rachana1/Machine-Learning-Based-Predictive-Maintenance.git
+
+Navigate to the project directory:
+
+cd Machine-Learning-Based-Predictive-Maintenance
+
+Install the required dependencies:
+
+pip install -r requirements.txt
+
+Launch the Streamlit application:
+
+streamlit run app.py
+
+Open the local URL displayed in the terminal to interact with the application.
+
+Limitations
+
+The project uses the AI4I 2020 benchmark dataset and has not been validated on live industrial equipment data.
+
+Risk categories are illustrative and are not validated industrial maintenance standards.
+
+The Streamlit application runs locally and has not been deployed as a production system.
+
+Author
+
+Developed as a machine learning project focused on predictive maintenance, industrial failure prediction, and explainable AI.
 
